@@ -1,6 +1,4 @@
-# Minesweeper
-
-### [▶ Play Minesweeper](https://xavio7.github.io/minesweeper/)
+# [Minesweeper](https://xavio7.github.io/minesweeper/)
 
 Two versions of the game:
 
