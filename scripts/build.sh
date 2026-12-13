@@ -52,6 +52,18 @@ rm -rf "$OUT"
 mkdir -p "$OUT"
 cp -R "$ROOT/v1" "$OUT/v1"
 cp -R "$ROOT/v2/web" "$OUT/v2"
+# Static hosts without rewrites (GitHub Pages) need index pages: v1 keeps
+# its original base.html, served as v1/index.html too, and / sends visitors to v2.
+cp "$OUT/v1/base.html" "$OUT/v1/index.html"
+cat > "$OUT/index.html" <<'HTML'
+<!doctype html>
+<meta charset="utf-8">
+<title>Minesweeper</title>
+<meta http-equiv="refresh" content="0; url=v2/">
+<link rel="canonical" href="v2/">
+<a href="v2/">Play Minesweeper</a>
+HTML
+touch "$OUT/.nojekyll"
 "$WASM_BINDGEN" --target web --no-typescript --out-dir "$OUT/v2/pkg" \
   "$ROOT/v2/target/wasm32-unknown-unknown/release/minesweeper_v2.wasm"
 
