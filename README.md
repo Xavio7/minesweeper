@@ -1,6 +1,11 @@
 # Minesweeper
 
-Two versions of Minesweeper, one domain:
+**Play it here: https://xavio7.github.io/minesweeper/**
+
+- v2 (latest): https://xavio7.github.io/minesweeper/v2/
+- v1 (original 2017 version): https://xavio7.github.io/minesweeper/v1/
+
+Two versions of Minesweeper, one site:
 
 | Path   | Version | Built with |
 |--------|---------|------------|
@@ -46,7 +51,13 @@ Run the engine's unit tests:
 cd v2 && cargo test
 ```
 
-## Deploying on Vercel (free)
+## Deployment
+
+### GitHub Pages (live)
+
+Every push to `master` runs [`.github/workflows/deploy-pages.yml`](.github/workflows/deploy-pages.yml), which builds the site and publishes `dist/` to the `gh-pages` branch. GitHub Pages serves that branch at https://xavio7.github.io/minesweeper/.
+
+### Vercel (alternative, free)
 
 1. Sign in at [vercel.com](https://vercel.com) with GitHub.
 2. Click **Add New… → Project** and import this repository.
