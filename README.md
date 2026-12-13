@@ -1,5 +1,12 @@
 # [Minesweeper](https://xavio7.github.io/minesweeper/)
 
+<p align="center">
+  <a href="https://xavio7.github.io/minesweeper/v2/"><img src="featureDocument/v2/images/desktop-dark.png" alt="Minesweeper v2 on desktop, dark theme" width="68%"></a>
+  <a href="https://xavio7.github.io/minesweeper/v2/"><img src="featureDocument/v2/images/phone-flagmode.png" alt="Minesweeper v2 on a phone, flag mode" width="25%"></a>
+</p>
+
+**[▶ Play it in your browser](https://xavio7.github.io/minesweeper/v2/)**
+
 Two versions of the game:
 
 | Version | Description | Built with |
@@ -31,3 +38,7 @@ Run the engine's unit tests:
 ```sh
 cd v2 && cargo test
 ```
+
+## License
+
+[MIT](LICENSE)
