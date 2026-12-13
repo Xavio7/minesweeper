@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+	
+<link rel="apple-touch-icon" sizes="57x57" href="fav/apple-icon-57x57.png">
+	<link rel="apple-touch-icon" sizes="60x60" href="fav/apple-icon-60x60.png">
+	<link rel="apple-touch-icon" sizes="72x72" href="fav/apple-icon-72x72.png">
+	<link rel="apple-touch-icon" sizes="76x76" href="fav/apple-icon-76x76.png">
+	<link rel="apple-touch-icon" sizes="114x114" href="fav/apple-icon-114x114.png">
+	<link rel="apple-touch-icon" sizes="120x120" href="fav/apple-icon-120x120.png">
+	<link rel="apple-touch-icon" sizes="144x144" href="fav/apple-icon-144x144.png">
+	<link rel="apple-touch-icon" sizes="152x152" href="fav/apple-icon-152x152.png">
+	<link rel="apple-touch-icon" sizes="180x180" href="fav/apple-icon-180x180.png">
+	<link rel="icon" type="image/png" sizes="192x192"  href="fav/android-icon-192x192.png">
+	<link rel="icon" type="image/png" sizes="32x32" href="fav/favicon-32x32.png">
+	<link rel="icon" type="image/png" sizes="96x96" href="fav/favicon-96x96.png">
+	<link rel="icon" type="image/png" sizes="16x16" href="fav/favicon-16x16.png">
+	<link rel="manifest" href="fav/manifest.json">
+	<meta name="msapplication-TileColor" content="#ffffff">
+	<meta name="msapplication-TileImage" content="fav/ms-icon-144x144.png">
+	<meta name="theme-color" content="#ffffff">
+
+	<!--<link rel="short icon" href="favicon.ico"/>-->
+	<title>Minesweeper</title>
+	<link rel="stylesheet" type="text/css" href="css/base.css">
+
+</head>
+<body oncontextmenu="return false">
+	<div id="dGameTitle">Minesweeper</div>
+
+	<div id="dGameWindow" >
+		
+		<div id="dUpper">
+			<div id="mine">10</div>
+			<div class="dLevel">
+				<select id="levelList">
+					<option value="1">Easy</option>
+					<option value="2">Regular</option>
+					<option value="3">Hard</option>
+				</select>	
+			</div>
+			<div id="info">Let's Play</div>
+			<div id="flag">0</div>
+			<div id="timer">00:00</div>
+		</div>
+		<div id="dGrid"></div>
+		
+		<div id="dLower">
+			<button id="btnStartGame" ><h2>Restart Game</h2></button>
+		</div>
+
+	</div>
+
+	<script src = "js/minesweeper.js"></script>
+</body>
+</html>
