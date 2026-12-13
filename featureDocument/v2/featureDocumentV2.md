@@ -2,7 +2,7 @@
 
 **Author:** Savio Bajpai
 **Status:** Final Draft
-**Previous version:** v1, Vanilla JavaScript (2017). See `featureDocument/featureDocumeFinalDraft.odt`.
+**Previous version:** v1, Vanilla JavaScript (2017). See `featureDocument/featureDocumentFinalDraft.odt`.
 **Live paths:** `/v2/` (this version) · `/v1/` (the original, unchanged)
 
 ---
